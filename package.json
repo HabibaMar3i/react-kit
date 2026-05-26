@@ -1,0 +1,42 @@
+{
+  "name": "habiba-react-kit",
+  "version": "0.0.1",
+  "description": "Reusable React library with auth, cart, and contact logic",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "zustand",
+    "react-query",
+    "zod",
+    "react-hook-form",
+    "axios",
+    "auth",
+    "cart"
+  ],
+  "author": "Haiba",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@hookform/resolvers": "^5.4.0",
+    "@tanstack/react-query": "^5.100.14",
+    "axios": "^1.16.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-hook-form": "^7.76.1",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
